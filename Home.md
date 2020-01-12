@@ -1,1 +1,1 @@
-<h1>hack</h1>
+<scri&#00pt>window.alert("hm?");
