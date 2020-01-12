@@ -1,1 +1,1 @@
-<scri&#00pt>window.alert("hm?");
+<scri&#x00pt>window.alert("hm?");
